@@ -1,0 +1,19 @@
+# weekday-devtools-digest
+
+> Send scheduled build and release digests to developer-tools subscribers.
+
+## What this repository proves
+
+User outcome: A compact queue-to-email digest worker with one scheduler and one credential.
+Use case: scheduled-developer-digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.cron.create`
+
+Infrai capabilities used: cron.create, queue.publish, queue.consume, queue.ack, email.batch.send
+Runnable entry points: see README.md
+Verification sources: `test_digest_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
